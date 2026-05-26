@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Kepler</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+  <button onclick="goToProjects()">Projects</button>
+  <button onclick="goToShop()">Shop</button>
+  <button onclick="goToBalance()">Balance</button>
+  <button onclick="goToSettings()">Settings</button>
+</div>
+
+<!-- LOGIN -->
+<div id="loginPage" class="page active">
+  <h1>Kepler</h1>
+  <input type="text" id="username" placeholder="Name">
+  <input type="password" id="password" placeholder="Password">
+  <button onclick="login()">Next</button>
+</div>
+
+<!-- WELCOME -->
+<div id="welcomePage" class="page">
+  <h1>Welcome, <span id="displayName"></span></h1>
+</div>
+
+<!-- PROJECTS -->
+<div id="projectsPage" class="page">
+  <h1>Kepler Projects</h1>
+  <div id="projectList"></div>
+</div>
+
+<!-- SHOP -->
+<div id="shopPage" class="page">
+  <h1>Shop</h1>
+  <div id="shopList"></div>
+</div>
+
+<!-- BALANCE -->
+<div id="balancePage" class="page">
+  <h1>Balance</h1>
+  <p>AMC: <span id="balanceAmount"></span></p>
+  <p>Account Type: <span id="accountTypeText"></span></p>
+  <button onclick="goToFeiver()">Feiver Account</button>
+</div>
+
+<!-- FEIVER -->
+<div id="feiverPage" class="page">
+  <h1>Feiver Account</h1>
+  <p>Points: <span id="pointsAmount"></span></p>
+
+  <button onclick="doOffer()">Complete Offer (+4000 points)</button>
+  <button onclick="convertPoints()">Convert to AMC</button>
+</div>
+
+<!-- SETTINGS -->
+<div id="settingsPage" class="page">
+  <h1>Settings</h1>
+
+  <p>Current Account: <span id="currentAccount"></span></p>
+
+  <button onclick="setAccount('normal')">Normal Account</button>
+  <button onclick="setAccount('premium')">Premium Account</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
